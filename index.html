@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mahayaghya CRM Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box" id="loginBox">
+        <h2>Login</h2>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div class="dashboard" id="dashboard" style="display:none;">
+        <h1>Welcome to Mahayaghya CRM</h1>
+        <div class="card">
+            <h3>Total Leads</h3>
+            <p>53</p>
+        </div>
+        <div class="card">
+            <h3>Pending Deliveries</h3>
+            <p>12</p>
+        </div>
+        <div class="card">
+            <h3>Closed Leads</h3>
+            <p>41</p>
+        </div>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
